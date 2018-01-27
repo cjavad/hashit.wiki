@@ -1,6 +1,3 @@
----
-layout: default
----
 
 <h1 id="hashit">hashit</h1>
 

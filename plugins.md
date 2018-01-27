@@ -1,6 +1,3 @@
----
-layout: default
----
 
 With the new release, i have added support for loading thirdparty hashfunction to hashit via load() and GLOBAL
 basicly it adds a new entry to GLOBAL.EXTRA with its' name and class. The way these plugins work are quite simple,

@@ -1,6 +1,3 @@
----
-layout: default
----
 
 # Usage of hashit
 

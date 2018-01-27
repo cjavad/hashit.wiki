@@ -1,6 +1,3 @@
----
-layout: default
----
 
 List off all supported hashes for all versions
 
