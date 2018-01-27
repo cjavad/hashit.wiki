@@ -48,7 +48,7 @@ The check function works by detect/selecting hashtype and file format then apply
 such as the hash, path and filesize. These indexes can then be used on the lists we create from the line in the file using the file formats
 parser.
 
-Due to some interface problems with snap, is it not posible to access devices than home and external drives. therefore i would recommend you to install it in --devmode but if you want you can also use classic.
+Due to some interface problems with snap, is it not posible to access devices than home and external drives. therefore i would recommend you to install it in --devmode but if you want you can also use classic. (Bypass: use sudo)
 ```
 
 >
@@ -91,7 +91,7 @@ Due to some interface problems with snap, is it not posible to access devices th
 
 - I interpet N/a as None At All because i can
 - The dist.zip (not in repo) contains all the old versions of the software
-- Detect only works for a few selected algoritms
+- Detect does not work with shake due to its integration
 - I would not recommend using -S --size because then you will have to specify it everytime you check
 - Detect format benchmarks (using timeit on python3 ubuntu):
     * BSD: 7-5 seconds (10**6)

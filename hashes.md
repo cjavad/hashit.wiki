@@ -37,7 +37,7 @@ so
 
 ```bash
 $ touch file
-$ python3 -m hashit -H shake_2 -f file
-49b9 file
+$ python3 -m hashit -H shake_2 file -sp
+49b9 ./file
 ```
 [back](README.md)
