@@ -23,10 +23,12 @@ by seperating each hash into a different tool (yes i am aware of that these tool
 See [docs/hashes.md](hashes.md) for the diffrent types of hashes supported
 
 ## Usage
+[](#usage)
 see [docs/usage.md](usage.md)
 
 
 ## Installing
+[](#install)
 
 I would recommend installing it from pypi like this
     
@@ -37,6 +39,7 @@ But you can also install it from snap
     snap install hashit (--devmode or --classic is recommend)
 
 ## Technical Notes
+[](#technical)
 ```
 There where a memory leak in the check function which caused wrong hashes to be resolved from my observatitions it
 has something to do with pythons generators, i fixed it by added an read-all mode (normal) and made it default in 
@@ -81,6 +84,7 @@ Due to some interface problems with snap, is it not posible to access devices th
 >```
 
 ## Links
+[](#links)
 [extra](extra.md) how to setup hashit (plugins & config)
 
 [pydocmd](pydoc.md) generated with pydocmd
@@ -88,6 +92,7 @@ Due to some interface problems with snap, is it not posible to access devices th
 [pydocs](pydocs/hashit.html) generated with pydocs
 
 ## Notes:
+[](#notes)
 
 - I interpet N/a as None At All because i can
 - The dist.zip (not in repo) contains all the old versions of the software
