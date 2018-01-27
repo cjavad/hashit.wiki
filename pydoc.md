@@ -77,7 +77,7 @@ otherwise.
 <h2 id="hashit.detect_format">detect_format</h2>
 
 ```python
-detect_format(s, use_size=False)
+detect_format(hashstr, use_size=False)
 ```
 Autodetect hash format, by checking the length and what it contains
 <h2 id="hashit.choose_hash">choose_hash</h2>
@@ -143,7 +143,7 @@ if the hash and optionally the size of the files matches the current state of th
 <h2 id="hashit.check">check</h2>
 
 ```python
-check(path, hashit, useColors=False, be_quiet=False, detectHash=True, sfv=False, size=False, bsdtag=False, strict=False, trace=False)
+check(path, hashit, usecolors=False, be_quiet=False, detecthash=True, sfv=False, size=False, bsdtag=False, strict=False, trace=False)
 ```
 Uses check_() to print the error messages and statuses corrent (for CLI)
 they are seperated so that you can use the python api i you so please.
@@ -367,4 +367,4 @@ shake(self, hashname, data=b'')
 Top-level api for hashlib.shake
 
 
-[back](README.md)
+[back](index.md)
