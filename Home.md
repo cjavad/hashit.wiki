@@ -22,13 +22,13 @@ by seperating each hash into a different tool (yes i am aware of that these tool
 
 See [docs/hashes.md](hashes.md) for the diffrent types of hashes supported
 
-## Usage
 [](#usage)
+## Usage
 see [docs/usage.md](usage.md)
 
 
+[](#installing)
 ## Installing
-[](#install)
 
 I would recommend installing it from pypi like this
     

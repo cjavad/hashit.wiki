@@ -30,10 +30,8 @@ For python3 is all from python2 and more:
 ## Experimental
 
 And for python3 a special syntax for the shake hash
-
 where by default shake-256 is used like this
-
-shake_(length)
+```shake_(length)```
 
 so 
 
@@ -42,4 +40,5 @@ $ touch file
 $ python3 -m hashit -H shake_2 file -sp
 49b9 ./file
 ```
+
 [back](index.md)
