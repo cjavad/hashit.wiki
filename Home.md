@@ -1,5 +1,3 @@
----
----
 
 [![](https://raw.githubusercontent.com/JavadSM/hashit/master/icon.png)](https://pypi.org/project/hashit) 
 # Hashit, an hashing application

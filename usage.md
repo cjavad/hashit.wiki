@@ -1,5 +1,3 @@
----
----
 
 # Usage of hashit
 
