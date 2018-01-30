@@ -42,57 +42,6 @@ LICENSE:
 
     NO ONE CAN CLAIM OWNERSHIP OF THIS "SOFTWARE" AND ASSOCIATED DOCUMENTATION FILES.
 
-<h2 id="hashit.fixpath">fixpath</h2>
-
-```python
-fixpath(path)
-```
-Fixpath converts the releative path into an absolute path
-    and if needed can append the path to the snap host-filesystem 
-    which if the application is in devmode gives hashit access to 
-    the hole filesystem, if you're not in devmode and you're still
-    using snap, then you will need sudo to access the intire system.
-    Also replaces / with \ on windows
-<h2 id="hashit.hashFile">hashFile</h2>
-
-```python
-hashFile(filename, hasher, memory_opt=False)
-```
-hashFile is a simple way to hash files using diffrent methods
-<h2 id="hashit.detect_format">detect_format</h2>
-
-```python
-detect_format(hashstr, use_size=False)
-```
-Autodetect hash format, by checking the length and what it contains
-<h2 id="hashit.load">load</h2>
-
-```python
-load(hashclass)
-```
-
-Add hashes to GLOBAL.EXTRA which is the dict that contains all the "extra"
-hash-functions such as Crc32, which allows external hashing algorithms to 
-be used as long as the have the same api as specified in docs/README.md
-
-returns True/False based on whether or not the data is loaded
-
-<h2 id="hashit.check_">check_</h2>
-
-```python
-check_(path, hashit, first_line, sfv=False, size=False, bsdtag=False)
-```
-Will read an file which have a SFV compatible checksum-file or a standard one and verify the files checksum
-    by creating an generator which loops over another generator which parses/reads the file and then it will check
-    if the hash and optionally the size of the files matches the current state of them. For more info on how this work
-    see docs/index.md`technical`.
-
-<h2 id="hashit.eprint">eprint</h2>
-
-```python
-eprint(*args, **kwargs)
-```
-Prints to stderr usefull for warnings and error messages
 <h2 id="hashit.supports_color">supports_color</h2>
 
 ```python
@@ -102,15 +51,12 @@ supports_color()
 Returns True if the running system's terminal supports color, and False
 otherwise.
 
-<h2 id="hashit.BSD">BSD</h2>
+<h2 id="hashit.hashFile">hashFile</h2>
 
 ```python
-BSD(self, filename=None, size=False)
+hashFile(filename, hasher, memory_opt=False)
 ```
-Parser for bsd and formater, also the
-    same as SFV() but BSD() instead of sfv uses
-    the bsd checksum output which is like this:
-        hashname (filename) = hash [size]
+hashFile is a simple way to hash files using diffrent methods
 <h2 id="hashit.reader">reader</h2>
 
 ```python
@@ -126,12 +72,33 @@ Creates generator for an file, better for larger files not part of the MEMOPT,
 load_all(list_of_hashclasses)
 ```
 Just for it, a function that loads all plugins in a list
-<h2 id="hashit.hashIter">hashIter</h2>
+<h2 id="hashit.check_">check_</h2>
 
 ```python
-hashIter(bytesiter, hasher, ashexstr=True)
+check_(path, hashit, first_line, sfv=False, size=False, bsdtag=False)
 ```
-Will hash the blockIter generator and return digest
+Will read an file which have a SFV compatible checksum-file or a standard one and verify the files checksum
+    by creating an generator which loops over another generator which parses/reads the file and then it will check
+    if the hash and optionally the size of the files matches the current state of them. For more info on how this work
+    see docs/index.md`technical`.
+
+<h2 id="hashit.BSD">BSD</h2>
+
+```python
+BSD(self, filename=None, size=False)
+```
+Parser for bsd and formater, also the
+    same as SFV() but BSD() instead of sfv uses
+    the bsd checksum output which is like this:
+        hashname (filename) = hash [size]
+<h2 id="hashit.check">check</h2>
+
+```python
+check(path, hashit, usecolors=False, be_quiet=False, detecthash=True, sfv=False, size=False, bsdtag=False, strict=False, trace=False)
+```
+Uses check_() to print the error messages and statuses corrent (for CLI)
+    they are seperated so that you can use the python api, if you so please.
+
 <h2 id="hashit.new">new</h2>
 
 ```python
@@ -149,22 +116,41 @@ Custom hash-init function that returns the hashes
 blockIter(afile, blocksize=65536)
 ```
 Will create a generator for reading a file
-<h2 id="hashit.SFV">SFV</h2>
+<h2 id="hashit.eprint">eprint</h2>
 
 ```python
-SFV(self, filename=None, size=False)
+eprint(*args, **kwargs)
 ```
-Class for parsing and creating sfv strings
-    SFV() contains all functions needed for parsing,
-    creating and formating SFV strings
-<h2 id="hashit.check">check</h2>
+Prints to stderr usefull for warnings and error messages
+<h2 id="hashit.fixpath">fixpath</h2>
 
 ```python
-check(path, hashit, usecolors=False, be_quiet=False, detecthash=True, sfv=False, size=False, bsdtag=False, strict=False, trace=False)
+fixpath(path)
 ```
-Uses check_() to print the error messages and statuses corrent (for CLI)
-    they are seperated so that you can use the python api, if you so please.
+Fixpath converts the releative path into an absolute path
+    and if needed can append the path to the snap host-filesystem 
+    which if the application is in devmode gives hashit access to 
+    the hole filesystem, if you're not in devmode and you're still
+    using snap, then you will need sudo to access the intire system.
+    Also replaces / with \ on windows
+<h2 id="hashit.load">load</h2>
 
+```python
+load(hashclass)
+```
+
+Add hashes to GLOBAL.EXTRA which is the dict that contains all the "extra"
+hash-functions such as Crc32, which allows external hashing algorithms to 
+be used as long as the have the same api as specified in docs/README.md
+
+returns True/False based on whether or not the data is loaded
+
+<h2 id="hashit.detect_format">detect_format</h2>
+
+```python
+detect_format(hashstr, use_size=False)
+```
+Autodetect hash format, by checking the length and what it contains
 <h2 id="hashit.choose_hash">choose_hash</h2>
 
 ```python
@@ -174,6 +160,20 @@ choose_hash(hash1, hashit)
 Uses detect.decect to identify hashes with a high accuracy but when
 there if some issues it will take user input. CLI-only
 
+<h2 id="hashit.SFV">SFV</h2>
+
+```python
+SFV(self, filename=None, size=False)
+```
+Class for parsing and creating sfv strings
+    SFV() contains all functions needed for parsing,
+    creating and formating SFV strings
+<h2 id="hashit.hashIter">hashIter</h2>
+
+```python
+hashIter(bytesiter, hasher, ashexstr=True)
+```
+Will hash the blockIter generator and return digest
 <h1 id="hashit.__main__">hashit.__main__</h1>
 
 Command line application for hashit
@@ -195,30 +195,18 @@ Same as Print() but instead of printing an object it calls it takes func (functi
 walk(go_over)
 ```
 Goes over a path an finds all files, appends them to a list and returns that list
-<h2 id="hashit.__main__.main_">main_</h2>
-
-```python
-main_(args)
-```
-Main function which is the cli parses arguments and runs appropriate commands
 <h2 id="hashit.__main__.exclude">exclude</h2>
 
 ```python
 exclude(items, excludes)
 ```
 Exclude removes all items in a list that is in the excludes list (for dirs)
-<h2 id="hashit.__main__.config">config</h2>
+<h2 id="hashit.__main__.main_">main_</h2>
 
 ```python
-config(parser)
+main_(args)
 ```
-Sets argvs' config and commands with argparse and returns it for good sake
-<h2 id="hashit.__main__.Print">Print</h2>
-
-```python
-Print(self, nargs=0, **kwargs)
-```
-Print action for argparse, takes one kwarg which is text the varible which contains the string to be printed
+Main function which is the cli parses arguments and runs appropriate commands
 <h2 id="hashit.__main__.main">main</h2>
 
 ```python
@@ -230,6 +218,18 @@ Main function with error catching, can force-exit with os._exit(1)
 this main function calls main_() and cathes any error while giving the user some "pretty"
 errors.
 
+<h2 id="hashit.__main__.Print">Print</h2>
+
+```python
+Print(self, nargs=0, **kwargs)
+```
+Print action for argparse, takes one kwarg which is text the varible which contains the string to be printed
+<h2 id="hashit.__main__.config">config</h2>
+
+```python
+config(parser)
+```
+Sets argvs' config and commands with argparse and returns it for good sake
 <h1 id="hashit.detection">hashit.detection</h1>
 
 
@@ -360,45 +360,45 @@ PRIORITY = {
     "sha1":["dsaEncryption", "DSA", "ecdsa-with-SHA1", "dsaWithSHA", "DSA-SHA"]
 }
 
-<h2 id="hashit.detection.NTUPLE">Closest</h2>
-
-```python
-Closest(self, /, *args, **kwargs)
-```
-Closest(certain, maybe)
-<h2 id="hashit.detection.detect">detect</h2>
-
-```python
-detect(s, table, maybe=True)
-```
-Compares result from datasets, finds connections and eleminates contestants
 <h2 id="hashit.detection.ishex">ishex</h2>
 
 ```python
 ishex(hexstr)
 ```
 Checks if string is hexidecimal
+<h2 id="hashit.detection.detect">detect</h2>
+
+```python
+detect(s, table, maybe=True)
+```
+Compares result from datasets, finds connections and eleminates contestants
 <h2 id="hashit.detection.generate_data_set">generate_data_set</h2>
 
 ```python
 generate_data_set(hashon, algos, hasher_that_takes_new)
 ```
 Generates dataset based on data and list of strings that can be used to create objects to use that data
+<h2 id="hashit.detection.NTUPLE">Closest</h2>
+
+```python
+Closest(self, /, *args, **kwargs)
+```
+Closest(certain, maybe)
 <h1 id="hashit.extra">hashit.extra</h1>
 
 Extra functions and classes for hashit
-<h2 id="hashit.extra.Crc32">Crc32</h2>
-
-```python
-Crc32(self, data=b'')
-```
-This class is an api for the crc32 function that is compatible with mor
 <h2 id="hashit.extra.shake">shake</h2>
 
 ```python
 shake(self, hashname, data=b'')
 ```
 Top-level api for hashlib.shake
+<h2 id="hashit.extra.Crc32">Crc32</h2>
+
+```python
+Crc32(self, data=b'')
+```
+This class is an api for the crc32 function that is compatible with mor
 
 
 [back](index.md)
