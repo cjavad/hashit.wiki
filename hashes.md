@@ -7,15 +7,12 @@ For all versions crc32 is supported
 
 For python2 is
 
-- md4
-- md5
 - sha
 - sha1 ('DSA-SHA', 'ecdsa-with-SHA1', 'dsaEncryption', 'DSA', 'dsaWithSHA')
 - sha224
 - sha256
 - sha384
 - sha512
-- ripemd160
 - whirlpool
 
 For python3 is all from python2 and more:
@@ -41,4 +38,3 @@ $ python3 -m hashit -H shake_2 file -sp
 49b9 ./file
 ```
 
-[back](index.md)

@@ -121,14 +121,11 @@ It also got a python-level api for those you want to integrate this into your ow
 from hashit import hashFile, new
 
 # init hashing class
-hasher = new("md5")
 hash_from_file = hashFile("file.txt", hasher, True) # (True) Activate memory optimatation, faster for larger files
 print(hash_from_file)
 
 print(new("sha3_256", b'DATA').hexdigest())
 print(new("crc32", b'DATA').hexdigest()) # custom hashes is also supported
 ```
-See [extra](extra.md) for more customization
 
 
-[back](index.md)
