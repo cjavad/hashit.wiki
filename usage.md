@@ -1,6 +1,9 @@
+# Hashit Usage
 
-# Usage of hashit
+### Pretty Gif
+![](https://raw.githubusercontent.com/JavadSM/hashit/master/img/demo.gif)
 
+## Usage
 Hashit takes arguments like this:
 ```bash
 usage: hashit [-h] [-p] [-V] [-l] [-hl] [-H hashname]
