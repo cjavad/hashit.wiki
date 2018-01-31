@@ -121,7 +121,7 @@ It also got a python-level api for those you want to integrate this into your ow
 from hashit import hashFile, new
 
 # init hashing class
-hasher = new(5")
+hasher = new("md5")
 hash_from_file = hashFile("file.txt", hasher, True) # (True) Activate memory optimatation, faster for larger files
 print(hash_from_file)
 

@@ -7,15 +7,15 @@ For all versions crc32 is supported
 
 For python2 is
 
--4
--5
+- md4
+- md5
 - sha
 - sha1 ('DSA-SHA', 'ecdsa-with-SHA1', 'dsaEncryption', 'DSA', 'dsaWithSHA')
 - sha224
 - sha256
 - sha384
 - sha512
-- rip160
+- ripemd160
 - whirlpool
 
 For python3 is all from python2 and more:

@@ -356,7 +356,7 @@ __list of which algorithms is most likly used (WIP)__
 
 
 PRIORITY = {
-    5":[5"],
+    "md5":["md5"],
     "sha1":["dsaEncryption", "DSA", "ecdsa-with-SHA1", "dsaWithSHA", "DSA-SHA"]
 }
 

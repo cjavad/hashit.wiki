@@ -8,7 +8,7 @@ written in python(3) for hashing an verifing files.
 File Formats it supports:
 
 - Default: where ```hash [size] filename```
-    * used by5sum
+    * used by md5sum
 
 - Simple File Verification ```filename hash [size]```
     * popular checksum file format
@@ -18,7 +18,7 @@ File Formats it supports:
 
 One of the reasons i created this program was because i thougth (from README.rst) that the current naming convention for
 hashing and file verification tools on debian based systems (they did better on bsd but still) where seriosly inefficent
-by seperating each hash into a different tool (yes i am aware of that these tools are implemented in C and making them into one program could most likely also cause the same kind of confusion) so hashit ships with all hash functions in one program/command where5 is the default.
+by seperating each hash into a different tool (yes i am aware of that these tools are implemented in C and making them into one program could most likely also cause the same kind of confusion) so hashit ships with all hash functions in one program/command where md5 is the default.
 
 See [docs/hashes](hashes) for the diffrent types of hashes supported
 
@@ -95,7 +95,7 @@ if 'exclude-string`' in 'path':
 [](#links)
 [extra](extra) how to setup hashit (plugins & config)
 
-[pydo](pydoc) generated with pydo
+[pydocmd](pydoc) generated with pydocmd
 
 [pydocs](pydocs/hashit.html) generated with pydocs
 
