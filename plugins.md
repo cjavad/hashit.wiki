@@ -56,4 +56,7 @@ load(tph)
 hasher = new("hashname")
 print(hashFile("somefile.ext", hasher, True))
 ```
+
+See [extra](extra) for more
+
 [back](index)
