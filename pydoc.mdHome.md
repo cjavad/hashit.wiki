@@ -12,7 +12,7 @@ for windows hence the choice of using python. while hashit supports both python 
 i would strongly recommend using python3 because that python3 comes with a newer version
 of hashlib and therefore many new hash-functions, altough it is posible to add these into
 python2 with the load() function which acts like a 'connecter' and enables hashit to use
-third-party hashing-functions as long as the have the same api as specified in docs/index.md
+third-party hashing-functions as long as the have the same api as specified in docs/index
 
 The GLOBAL dict contains all the configurations for this program, translations, error messages
 settings, plugins and more.
@@ -131,7 +131,7 @@ load(hashclass)
 
 Add hashes to GLOBAL.EXTRA which is the dict that contains all the "extra"
 hash-functions such as Crc32, which allows external hashing algorithms to
-be used as long as the have the same api as specified in docs/README.md
+be used as long as the have the same api as specified in docs/README
 
 returns True/False based on whether or not the data is loaded
 
@@ -167,7 +167,7 @@ check_files(path, hashit, first_line, sfv=False, size=False, bsdtag=False, dry_r
 Will read an file which have a SFV compatible checksum-file or a standard one and verify the files checksum
 by creating an generator which loops over another generator which parses/reads the file and then it will check
 if the hash and optionally the size of the files matches the current state of them. For more info on how this work
-see docs/index.md#technical.
+see docs/index#technical.
 
 <h2 id="hashit.check">check</h2>
 
@@ -402,4 +402,4 @@ shake(self, hashn, data=b'')
 Top-level api for hashlib.shake
 
 
-[back](index.md)
+[back](index)

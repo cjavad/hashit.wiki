@@ -60,6 +60,6 @@ hasher = new("hashname")
 print(hashFile("somefile.ext", hasher, True))
 ```
 
-See [extra](extra.md) for more
+See [extra](extra) for more
 
-[back](index.md)
+[back](index)
