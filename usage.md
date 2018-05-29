@@ -1,7 +1,10 @@
+---
+layout: default
+---
 # Hashit Usage
 
 ### Pretty Gif
-![](https://raw.githubusercontent.com/JavadSM/hashit/master/img/demo.gif)
+![](https://raw.githubusercontent.com/cjavad/hashit/master/img/demo.gif)
 
 ## Usage
 Hashit takes arguments like this:
@@ -129,6 +132,7 @@ $ hashit -l LICENSE -o license.chk
 $ hashit -cl license.chk LICENSE
 \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\: OK
 ©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©: OK
+©-------------------------------------------------------------------------------©: OK
 ©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©: OK
 MIT License                                         : OK
 : OK
@@ -156,6 +160,7 @@ NO ONE CAN CLAIM OWNERSHIP OF THIS "SOFTWARE" AND ASSOCIATED DOCUMENTATION FILES
 : OK
 Icon from freepik.com all rights reserved: OK
 ©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©©: OK
+©-------------------------------------------------------------------------------©: OK
 ```
 
 
