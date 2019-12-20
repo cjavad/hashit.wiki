@@ -179,7 +179,7 @@ print(hash_from_file)
 print(new("sha3_256", b'DATA').hexdigest())
 print(new("crc32", b'DATA').hexdigest()) # custom hashes is also supported
 ```
-See [extra](extra.md) for more customization and extended api usage from python
+See [extra](extra) for more customization and extended api usage from python
 
 
-[back](index.md)
+[back](index)

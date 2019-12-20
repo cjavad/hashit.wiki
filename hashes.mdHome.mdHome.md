@@ -44,4 +44,4 @@ $ python3 -m hashit -H shake_2 file -sp
 49b9 ./file
 ```
 
-[back](index.md)
+[back](index)
